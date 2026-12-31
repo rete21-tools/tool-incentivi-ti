@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-30T16:23:04Z",
-  "data": "2026-12-30",
+  "timestamp": "2026-12-31T16:03:54Z",
+  "data": "2026-12-31",
   "fonte": "GitHub Actions — verifica AI giornaliera con ricerca web",
-  "testo": "Errore: risposta vuota dal modello. Dettaglio: {\"type\": \"error\", \"error\": {\"type\": \"invalid_request_error\", \"message\": \"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"}, \"request_id\": \"req_011CiYDeYLV2vZAhLzrBSaEj\"}"
+  "testo": "Errore: risposta vuota dal modello. Dettaglio: {\"type\": \"error\", \"error\": {\"type\": \"invalid_request_error\", \"message\": \"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"}, \"request_id\": \"req_011Cia5ziP7WWjeuWmrsoFbF\"}"
 }
